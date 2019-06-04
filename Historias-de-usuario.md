@@ -49,4 +49,3 @@ Para supervisores independientes que vigilan la transparencia de las cuentas pú
 
 ***
 Si quieres agregar una nueva historia o modificar alguna de las que se han propuesto toma en cuenta las siguientes [instrucciones](https://github.com/CiudadesAbiertas/vocab-economía-deuda/wiki/Gesti%C3%B3n-de-issues)
-
