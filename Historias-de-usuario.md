@@ -1,4 +1,7 @@
+En esta sección se recopilan las Historias de Usuario generadas a partir de los Casos de Uso identificados previamente.
 
+Id | Caso de Uso | Historia de Usuario
+-- | :------------: | --
 HU1 | 1 | 
 La ciudadanía necesita saber qué porcentaje de deuda corresponde _per cápita_ y de esta forma saber en qué situación está el municipio donde vive para acometer la política económica que se desprende en los presupuestos de su localidad. 
 HU2 | 1 |
@@ -43,4 +46,7 @@ H21 | 5 |
 El remanente de tesorería es un dato de cierre de ejercicio por lo que los medios de comunicación interesados en un ayuntamiento tienen información real de la situación económica en la que se encuentra un municipio desde el punto de vista de su deuda. 
 H22 | 5 |
 Para supervisores independientes que vigilan la transparencia de las cuentas públicas es un dato relevante por un lado conocer con un indicador el estado económico de un municipio al cierre de su ejercicio siendo, asimismo, una herramienta de análisis comparativo relevante, respecto a la situación de la autonomía a la que pertenece, y de ésta con respecto a las cuentas públicas nacionales, permitiendo también realizar comparaciones.
+
+***
+Si quieres agregar una nueva historia o modificar alguna de las que se han propuesto toma en cuenta las siguientes [instrucciones](https://github.com/CiudadesAbiertas/vocab-economía-deuda/wiki/Gesti%C3%B3n-de-issues)
 
