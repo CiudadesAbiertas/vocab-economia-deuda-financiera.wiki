@@ -1,7 +1,7 @@
 En esta sección se recopilan las Historias de Usuario generadas a partir de los Casos de Uso identificados previamente.
 
 Id | Caso de Uso | Historia de Usuario
--- | :------------: | --
+| -- | :------------: | -- |
 HU1 | 1 | 
 La ciudadanía necesita saber qué porcentaje de deuda corresponde _per cápita_ y de esta forma saber en qué situación está el municipio donde vive para acometer la política económica que se desprende en los presupuestos de su localidad. 
 HU2 | 1 |
