@@ -1,4 +1,5 @@
 # Caso 1  
+### Descripción
 ## La deuda pública como un dato comparativo
 La deuda de un ayuntamiento es comparable con la realidad del endeudamiento de una autonomía, localidad cercana y el conjunto del país. También un análisis comparativo servirá para establecer un “termómetro” del endeudamiento público por áreas y zonas. El dato de la evolución de deuda de un municipio (el valor nominal o porcentual) es revelador de la su situación económica, de su capacidad de financiación y de su política del gasto. 
 
