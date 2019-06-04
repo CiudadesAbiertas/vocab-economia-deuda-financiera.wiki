@@ -1,9 +1,9 @@
 En esta sección se recopilan las Historias de Usuario generadas a partir de los Casos de Uso identificados previamente.
 
 Id | Caso de Uso | Historia de Usuario
--- | :------------: | --
+:-- | :------------: | --:
 HU1 | 1 | 
-La ciudadanía necesita saber qué porcentaje de deuda corresponde _per cápita_ y de esta forma saber en qué situación está el municipio donde vive para acometer la política económica que se desprende en los presupuestos de su localidad. 
+:::La ciudadanía necesita saber qué porcentaje de deuda corresponde _per cápita_ y de esta forma saber en qué situación está el municipio donde vive para acometer la política económica que se desprende en los presupuestos de su localidad. 
 HU2 | 1 |
 Una empresa “reutilizadora” de datos a partir de los datos de la deuda de los municipios de su región contempla establecer que ciudades han conseguido reducir su deuda en los últimos años y qué política económica han seguido para paliarla a partir de los datos obtenidos con el fin de ofrecer un informe de las condiciones económicas de una región.
 HU3 | 1 |
