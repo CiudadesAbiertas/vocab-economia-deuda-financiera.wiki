@@ -5,7 +5,7 @@ Se pretende identificar cuál ha sido la política de ahorro público de una ent
 
 Este dato es un indicador de transparencia. Para su determinación se considera la diferencia entre los ingresos corrientes (capítulo I al V) y los gastos corrientes (capítulos I, II y IV) descontando el importe de una anualidad teórica de amortización de cada uno de los préstamos y empréstitos propios y avalados a terceros pendientes de reembolso. 
 Ahorro neto = Ingresos por operaciones corrientes (capítulos I al V) – Gastos por operaciones corrientes (capítulos I, II y IV) – Gastos Pasivo financiero (capítulo IX)
-De acuerdo, a la ley
+De acuerdo, a la norma [Orden EHA/3565/2008](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2008-19916), de 3 de diciembre, por la que se aprueba la estructura de los presupuestos de las entidades locales
 
 ## Actores 
 
