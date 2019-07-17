@@ -1,5 +1,5 @@
 ## Descripción
-De acuerdo con la obligación legal para los ayuntamientos que impone el Real Decreto-ley 8/2013, de 28 de junio, de medidas urgentes contra la morosidad de las administraciones públicas y de apoyo a entidades locales con problemas financieros, en su Artículo 4., se establece la obligación de disponer de la información de los plazos de los acreedores y proveedores municipales.
+De acuerdo con la obligación legal para los ayuntamientos que impone el [Real Decreto-ley 8/2013](https://www.boe.es/buscar/doc.php?id=BOE-A-2013-7063), de 28 de junio, de medidas urgentes contra la morosidad de las administraciones públicas y de apoyo a entidades locales con problemas financieros, en su Artículo 4., se establece la obligación de disponer de la información de los plazos de los acreedores y proveedores municipales.
 
 ## Flujo
 
