@@ -4,7 +4,7 @@ El “indicador” más conocido es el que elaboró International Transparency, 
 En España, existen otros tantos indicadores, por ejemplo, la consultora Sielocal, desciende al detalle y estudia la deuda pública mediante ["Índice de coste de la deuda"](http://www.sielocal.com/informe/171/Indice-del-coste-de-la-deuda) y para las entidades locales.
 ## Flujo
 El índice de coste de la deuda muestra el porcentaje que suponen los gastos financieros ocasionados por el endeudamiento con relación al volumen total de deuda.
-*"Índice de coste de la deuda"*      Obligaciones reconocidas por los Gastos financieros entre el total de la deuda
+**Índice de coste de la deuda**      Obligaciones reconocidas por los Gastos financieros entre el total de la deuda
 Los gastos financieros son los gastos derivados de los préstamos solicitados por el ayuntamiento, intereses financieros, así como los gastos de emisión o formalización, modificación o cancelación de cualquier tipo de operación financiera que pueden extraerse del Capítulo III del presupuesto de gastos del ayuntamiento.
 
 Este indicador refleja, por tanto, el coste que soporta anualmente la Entidad Pública como consecuencia de la apelación al endeudamiento. Entre los gastos financieros se recogen todos aquellos desembolsos (intereses explícitos, las comisiones, etc.) que la Entidad ha de afrontar durante el ejercicio por la deuda que está utilizando en su estructura financiera.
