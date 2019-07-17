@@ -29,4 +29,4 @@ H24 | 6 | Cualquier supervisor, institucional o independiente requiere conocer c
 H25 | 7 | Una entidad financiera debe valorar la refinanciación de un crédito municipal y necesita información de todos los créditos financieros financieros que un Ayuntamiento tiene. Asimismo, desea conocer si tiene valores de renta fija, préstamos o créditos transferidos a terceros, factoring sin recurso, y si dispone de un Fondo de Financiación Pago a Proveedores. 
 
 ***
-Si quieres agregar una nueva historia o modificar alguna de las que se han propuesto toma en cuenta las siguientes [instrucciones](https://github.com/CiudadesAbiertas/vocab-economía-deuda/wiki/Gesti%C3%B3n-de-issues)
+Si quieres agregar una nueva historia o modificar alguna de las que se han propuesto toma en cuenta las siguientes [instrucciones](https://github.com/CiudadesAbiertas/vocab-hacienda-presupuesto/wiki/Gesti%C3%B3n-de-issues)
