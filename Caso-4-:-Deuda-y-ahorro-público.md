@@ -1,5 +1,5 @@
 ## Descripción
-Se pretende identificar cuál ha sido la política de ahorro público de una entidad local en los últimos años. Una de las vías para identificarlo es valorar la evolución del "ahorro neto" del municipio. Este indicador de la deuda tiene por objeto valorar la capacidad que tendría la entidad local para hacer frente a futuras obligaciones que pudiera contraer por nuevas operaciones de endeudamiento a partir del excedente generado en el resultado de operaciones corrientes u ordinarias, sin considerar los costes financieros. 
+Se pretende identificar cuál ha sido la política de ahorro público de una entidad local en los últimos años. Una de las vías para identificarlo es valorar la evolución del "ahorro neto" del municipio. Este indicador de la deuda tiene por objeto valorar la capacidad que tendría la entidad local para hacer frente a futuras obligaciones que pudiera contraer por nuevas operaciones de endeudamiento a partir del excedente generado en el resultado de operaciones corrientes u ordinarias, sin considerar los costes financieros. (ver definición de [Ahorro Neto Legal](http://www.rendiciondecuentas.es/es/informaciongeneral/equilibrifinanciero/AhorroLegal.html) en Rendición de Cuentas).
 
 ## Flujo
 
