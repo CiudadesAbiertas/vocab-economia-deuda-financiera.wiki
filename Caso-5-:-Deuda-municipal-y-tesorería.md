@@ -1,7 +1,0 @@
-## Descripción
-La deuda pública de un ayuntamiento es, en ocasiones, un concepto contable temporal, en el que intervienen tanto los plazos de amortización como la posible refinanciación de la misma.  Es necesario, a su vez, proporcionar al observador de las cuentas públicas abiertas otras magnitudes de referencia.  El "remanente de tesorería" es un indicador válido para situar el estado de las cuentas de un municipio respecto a su deuda. Cuantifica e informa sobre el excedente o el déficit de financiación a corto plazo que la entidad tiene a fecha de cierre del ejercicio. Esto equivale a lo que en una sociedad mercantil se denomina "fondo de maniobra" que se puede entender como el "semáforo" de la liquidez de un ayuntamiento. 
-## Flujo
-El *"remanente de tesorería"* refleja la situación de liquidez de la entidad al cierre del ejercicio, que se encuentra disponible para financiar gastos, resultando un indicador muy importante para valorar la solvencia financiera a corto plazo de la entidad local. El "remanente de tesorería" se obtiene como suma de los fondos líquidos más los derechos pendientes de cobro, deduciendo las obligaciones pendientes de pago y agregando las partidas pendientes de aplicación. En síntesis, es el indicador que presenta la situación financiera de la entidad si, a 31 de diciembre, tuviese que pagar todas sus deudas con sus recursos a corto plazo.
-
-## Actores 
-Ayuntamiento | Ciudadanía | Supervisores independientes. Organizaciones no gubernamentales enfocados a transparencia | Medios de comunicación 
