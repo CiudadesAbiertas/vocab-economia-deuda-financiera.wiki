@@ -4,4 +4,4 @@ Los actores requieren acceder a la información detallada de la deuda pública f
 La ciudadanía y los diferentes organismos utilizan una aplicación que les permite acceder a la información detallada de la deuda pública financiera tanto de préstamos y amortizaciones como de emisiones y amortizaciones. Asimismo puede consultar la información de avales. El actor puede realizar diferentes tipos de búsqueda, por ejemplo por entidad prestamista o por período de préstamo/emisión.
 
 ## Actores
-Ayuntamiento | Ciudadanía | Medios de comunicación | Organizaciones que velan por la transparencia |  Agencia de calificación de riesgos | Entidad financiera
+Ayuntamiento | Ciudadanía | Medios de comunicación | Organizaciones que velan por la transparencia |  Agencia de calificación de riesgos | Entidad prestamista
