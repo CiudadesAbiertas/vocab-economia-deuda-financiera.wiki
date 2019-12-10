@@ -5,4 +5,4 @@ Los datos agregados de la deuda pública económica, es decir la deuda por la ad
 Los actores requieren acceder a los datos agregados de la deuda pública comercial de un ayuntamiento y sus entidades dependientes. Esto se refiere tanto al informe trimestral de morosidad como al  informe del PMP mensual para poder realizar diferentes análisis y comparaciones. 
 
 ## Actores
-Ayuntamiento | Ciudadanía | Medios de comunicación  | Organizaciones que velan por la transparencia | Agencia de calificación de riesgos | Entidad prestamista
+Ayuntamiento | Ciudadanía | Medios de comunicación  | Organizaciones que velan por la transparencia | Agencia de calificación de riesgos | Proveedores
