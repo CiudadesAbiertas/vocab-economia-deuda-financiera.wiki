@@ -11,5 +11,5 @@
 
 ***
 ## Mantenimiento
-* [Gestión de Issues](https://github.com/CiudadesAbiertas/vocab-economia-deuda/wiki/Gestión-de-issues)
+* [Gestión de Issues](https://github.com/CiudadesAbiertas/vocab-economia-deuda/wiki/Creaci%C3%B3n-de-Issues)
 
