@@ -10,7 +10,7 @@ HU5 | 2 | Como entidad bancaria, a la que un ayuntamiento solicita un crédito o
 HU6 | 2 | Como ciudadano u organismo me interesa conocer todos los préstamos concedidos por determinada entidad prestamista. 
 HU7 | 2 | Como ciudadano quiero conocer la información detallada acerca de una determinada emisión de la cual soy titular con la finalidad de conocer por ejemplo la fecha y precio de amortización.
 HU8 | 3 | Como proveedor quiero conocer el informe trimestral de morosidad y el informe del PMP mensual con la finalidad de conocer el retraso en el pago y el promedio de días de pago a proveedores del ayuntamiento.
-HU9 | 4 | Como ciudadanía o medio de comunicación  quiero conocer la evolución del PMP trimestral del ayuntamiento a lo largo de varios años.
+HU9 | 3 | Como ciudadanía o medio de comunicación  quiero conocer la evolución del PMP trimestral del ayuntamiento a lo largo de varios años.
 
 ***
 Si quieres agregar una nueva historia o modificar alguna de las que se han propuesto toma en cuenta las siguientes [instrucciones](https://github.com/CiudadesAbiertas/vocab-hacienda-presupuesto/wiki/Gesti%C3%B3n-de-issues)
