@@ -6,9 +6,9 @@ HU1 | 1 | Como ciudadano/a, organización no gubernamental, agencia calificadora
 HU2 | 1 | Como medio de comunicación necesito  conocer las entidades prestamistas ( entidades financieras públicas y privadas, etc.) con las que el ayuntamiento tiene créditos concedidos, para publicar un ranking de entidades prestamistas por concesiones de crédito.
 HU3 | 1 | Como ciudadano/a me interesa saber cuál es el porcentaje de deuda por habitante que me corresponde  en el municipio donde resido. (Este caso de uso se muestra como ejemplo pues para su cálculo se requieren también datos demográficos externos al dominio del vocabulario de deuda).
 HU4 | 1 | Como ciudadano/a u organismo me interesa conocer la carga financiera de la deuda.
-HU5 | 2 | Como entidad bancaria, a la que un ayuntamiento solicita un crédito o ampliación de uno existente, necesito conocer qué otras entidades prestamistas están participando de la deuda pública financiera y en qué condiciones (por ejemplo tipo de interés, tipo de préstamo), para evaluar el endeudamiento del ayuntamiento.   
-HU6 | 2 | Como ciudadano u organismo me interesa conocer todos los préstamos concedidos por determinada entidad prestamista.
-HU7 | 2 | Como ciudadano quiero conocer la información detallada de una determinada emisión de la cual soy titular con la finalidad de conocer por ejemplo la fecha y precio de amortización.
+HU5 | 1 | Como entidad bancaria, a la que un ayuntamiento solicita un crédito o ampliación de uno existente, necesito conocer qué otras entidades prestamistas están participando de la deuda pública financiera y en qué condiciones (por ejemplo tipo de interés, tipo de préstamo), para evaluar el endeudamiento del ayuntamiento.   
+HU6 | 1 | Como ciudadano u organismo me interesa conocer todos los préstamos concedidos por determinada entidad prestamista.
+HU7 | 1 | Como ciudadano quiero conocer la información detallada de una determinada emisión de la cual soy titular con la finalidad de conocer por ejemplo la fecha y precio de amortización.
 HU8 | 2 | Como proveedor quiero acceder el informe trimestral de morosidad y el informe mensual del PMP con la finalidad de conocer el retraso en el pago y el promedio de días de pago a proveedores del ayuntamiento.
 HU9 | 2 | Como ciudadanía o medio de comunicación quiero conocer la evolución del PMP trimestral y del PMP mensual del ayuntamiento, a lo largo de varios años.
 
