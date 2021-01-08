@@ -13,4 +13,4 @@ HU8 | 2 | Como proveedor quiero acceder el informe trimestral de morosidad y el 
 HU9 | 2 | Como ciudadanía o medio de comunicación quiero conocer la evolución del PMP trimestral y del PMP mensual del ayuntamiento, a lo largo de varios años.
 
 ***
-Si quieres agregar una nueva historia o modificar alguna de las que se han propuesto toma en cuenta las siguientes [instrucciones](https://github.com/CiudadesAbiertas/vocab-economia-deuda/wiki/Creaci%C3%B3n-de-Issues)
+Si quieres agregar una nueva historia o modificar alguna de las que se han propuesto toma en cuenta las siguientes [instrucciones](https://github.com/CiudadesAbiertas/vocab-economia-deuda-financiera/wiki/Creaci%C3%B3n-de-Issues)
